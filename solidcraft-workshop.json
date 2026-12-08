@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "arcweave",
+  "name": "ArcWeave",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.50.0",
+  "summary": "Non-planar 3D printing toolpath generator and preflight diagnostics for SolidCraft.",
+  "description": "README.md",
+  "category": "generators",
+  "tags": ["non-planar", "3d-printing", "toolpath", "gcode", "klipper", "vase", "strand"],
+  "permissions": [],
+  "files": [
+    { "asset": "arcweave-0.1.0.zip", "role": "package" },
+    { "path": "images/demo-wave-vase.png", "role": "image" },
+    { "path": "images/demo-strand-wall.png", "role": "image" }
+  ]
+}
