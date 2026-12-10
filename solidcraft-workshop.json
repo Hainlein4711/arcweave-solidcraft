@@ -16,7 +16,8 @@
     "gcode",
     "klipper",
     "vase",
-    "strand"
+    "strand",
+    "preview"
   ],
   "permissions": [],
   "files": [
@@ -30,6 +31,14 @@
     },
     {
       "path": "images/demo-strand-wall.png",
+      "role": "image"
+    },
+    {
+      "path": "images/preview-whole-part.png",
+      "role": "image"
+    },
+    {
+      "path": "images/preview-curved-top.png",
       "role": "image"
     }
   ]

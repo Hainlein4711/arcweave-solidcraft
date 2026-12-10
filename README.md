@@ -20,9 +20,30 @@ Official SolidCraft Workshop & single-ZIP release mirror for the **ArcWeave** co
 
 ## What This Plugin Adds
 
-- `arcweave.configure` — Configure non-planar toolpaths (`nonplanar-vase`, `strand-wall`, `hybrid-vessel`, `strand-calib`), derive bounding dimensions (`inspect.measure`) or read named sketch outlines (`sketch.inspect`), and store the spec in `.sc` designs (`storage@0.1`).
-- `arcweave.diagnostics` — Read-only preflight collision, volumetric flow, layer-time, and overhang checks.
-- `arcweave.save-machine-profile` — Persist custom `MachineProfile` JSONs in SolidCraft user storage (`user-storage@0.1`).
+- `arcweave.configure` — Choose a generator and store its settings in the design: `mesh-nonplanar-top` (any closed body, curved top layers where the head allows), `mesh-vase` (spiral that follows a body), and the parametric `nonplanar-vase`, `strand-wall`, `hybrid-vessel`, `strand-calib`.
+- `arcweave.diagnostics` — Read-only checks: print-head collision, volumetric flow, layer time, overhangs.
+- `arcweave.preview` *(release after 0.2.0)* — Draws the toolpath into the design as a coloured 3D sketch, so you can look at it before exporting.
+- `arcweave.save-machine-profile` — Store your own `MachineProfile` JSON in SolidCraft user storage.
+
+## Quick start
+
+1. Install this plugin and **`Hainlein4711/arcweave-export-solidcraft`**.
+2. Model or open a closed body. Run **ArcWeave › `configure`**, pick **Mesh Non-Planar Top**, enter the body's name (e.g. `Body1`) and your machine profile.
+3. Run **ArcWeave › `diagnostics`** and fix what it reports.
+4. Run **ArcWeave › `preview`** and hide the body to see the toolpath:
+
+   ![Whole toolpath of a domed part: orange base, blue walls, grey infill, pink curved top](images/preview-whole-part.png)
+
+   Large parts show every n-th layer; layers with curved paths are kept first. **From Height** / **To Height** show one range in full:
+
+   ![Only the layers above 20 mm: curved top in pink, planar rim at the steep edges in blue](images/preview-curved-top.png)
+
+5. Export with **ArcWeave Non-Planar 3MF** or **ArcWeave Non-Planar G-code** and check the G-code in a viewer before printing.
+
+Full quick start: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/ArcWeave/blob/main/docs/SOLIDCRAFT-QUICKSTART.md)
+
+> [!NOTE]
+> Not yet tested on a printer. With the generic Klipper profile only top surfaces up to about 10–12° are printed curved; steeper areas stay planar.
 
 ![ArcWeave Free-Strand Lattice Wall](images/demo-strand-wall.png)
 
