@@ -3,7 +3,7 @@
   "id": "arcweave",
   "name": "ArcWeave",
   "kind": "plugin",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "licence": "Apache-2.0",
   "min_app_version": "0.50.0",
   "summary": "Non-planar 3D printing toolpath generator and preflight diagnostics for SolidCraft.",
@@ -22,7 +22,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "arcweave-0.2.0.zip",
+      "asset": "arcweave-0.3.0.zip",
       "role": "package"
     },
     {
