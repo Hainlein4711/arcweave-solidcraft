@@ -4,19 +4,23 @@ Official SolidCraft Workshop & single-ZIP release mirror for the **ArcWeave** co
 
 ![ArcWeave Non-Planar Wave Vase](images/demo-wave-vase.png)
 
+> [!IMPORTANT]
+> **Two-plugin setup:** This plugin (`ArcWeave`) handles configuration, preflight diagnostics, and 3D viewport preview. To export `.gcode` / `.gcode.3mf` / `.awstl` / `.awglb`, also install the companion **[ArcWeave Exporter](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export)** ([GitHub](https://github.com/Hainlein4711/arcweave-export-solidcraft)).
+
+- **SolidCraft Workshop:** https://workshop.solidcraft.io/plugin/hainlein/arcweave
+- **Companion exporter plugin (`arcweave-export`):** [Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export) · [GitHub](https://github.com/Hainlein4711/arcweave-export-solidcraft)
 - **Full source code, CLI, Browser Studio, examples & issue tracker:** https://github.com/Hainlein4711/ArcWeave
-- **Companion exporter plugin (`arcweave-export`):** https://github.com/Hainlein4711/arcweave-export-solidcraft
 - **License:** Dual-licensed under **MIT OR Apache-2.0** (see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE)).
 
 ## Install in SolidCraft
 
-1. Install from **SolidCraft Workshop**, or open **Preferences › Plugins › Install from URL…** and paste:
+1. **Recommended:** Open **[ArcWeave on SolidCraft Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave)** (and **[ArcWeave Exporter](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export)**) and click **Open in SolidCraft**.
+2. Or open **Preferences › Plugins › Install from URL…** and paste:
    ```text
    Hainlein4711/arcweave-solidcraft
    ```
    *(or `https://github.com/Hainlein4711/arcweave-solidcraft`)*
-2. Review the requested permissions and click **Install**.
-3. Also install **`Hainlein4711/arcweave-export-solidcraft`** to add direct `.gcode` / `.gcode3mf` / `.awstl` / `.awglb` export.
+3. Review the requested permissions and click **Install**, then install **`Hainlein4711/arcweave-export-solidcraft`** as well.
 
 ## What This Plugin Adds
 
@@ -49,3 +53,7 @@ Full quick start: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/Arc
 
 > [!WARNING]
 > Non-planar and free-strand toolpaths move X, Y, and Z simultaneously. Always verify generated G-code in a previewer, adapt your `MachineProfile` / print-head collision envelope, and supervise initial runs. Provided **"AS IS"** without warranty (`MIT OR Apache-2.0`).
+
+## Feedback & Questions
+
+Have you tried ArcWeave on a part or slicer? Leave a comment on the [Workshop page](https://workshop.solidcraft.io/plugin/hainlein/arcweave) or open an issue on [Hainlein4711/ArcWeave](https://github.com/Hainlein4711/ArcWeave/issues).
