@@ -24,7 +24,7 @@ Official SolidCraft Workshop & single-ZIP release mirror for the **ArcWeave** co
 
 ## What This Plugin Adds
 
-- `arcweave.configure` — Choose a generator and store its settings in the design: `mesh-nonplanar-top` (any closed body, curved top layers where the head allows), `mesh-vase` (spiral that follows a body), and the parametric `nonplanar-vase`, `strand-wall`, `hybrid-vessel`, `strand-calib`.
+- `arcweave.configure` — Choose a generator and store its settings in the design: `mesh-nonplanar-top` (any closed body, curved top layers with `lines` or `concentric` top skin), `mesh-vase` (spiral that follows a body), `nonplanar-dome` (true 3D curved dome/bowl/lamp-shade shells), and the parametric `nonplanar-vase`, `strand-wall`, `hybrid-vessel`, `strand-calib`.
 - `arcweave.diagnostics` — Read-only checks: print-head collision, volumetric flow, layer time, overhangs.
 - `arcweave.preview` *(release after 0.2.0)* — Draws the toolpath into the design as a coloured 3D sketch, so you can look at it before exporting.
 - `arcweave.save-machine-profile` — Store your own `MachineProfile` JSON in SolidCraft user storage.
