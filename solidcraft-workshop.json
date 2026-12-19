@@ -40,6 +40,10 @@
     {
       "path": "images/preview-curved-top.png",
       "role": "image"
+    },
+    {
+      "path": "images/demo-nonplanar-dome.png",
+      "role": "image"
     }
   ]
 }

@@ -51,6 +51,8 @@ Full quick start: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/Arc
 
 ![ArcWeave Free-Strand Lattice Wall](images/demo-strand-wall.png)
 
+![ArcWeave Non-Planar Dome](images/demo-nonplanar-dome.png)
+
 > [!WARNING]
 > Non-planar and free-strand toolpaths move X, Y, and Z simultaneously. Always verify generated G-code in a previewer, adapt your `MachineProfile` / print-head collision envelope, and supervise initial runs. Provided **"AS IS"** without warranty (`MIT OR Apache-2.0`).
 
