@@ -12,6 +12,8 @@ Official SolidCraft Workshop & single-ZIP release mirror for the **ArcWeave** co
 - **Full source code, CLI, Browser Studio, examples & issue tracker:** https://github.com/Hainlein4711/ArcWeave
 - **License:** Dual-licensed under **MIT OR Apache-2.0** (see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE)).
 
+**Requires SolidCraft 0.50.0 or newer.** If the install fails, update SolidCraft first.
+
 ## Install in SolidCraft
 
 1. **Recommended:** Open **[ArcWeave on SolidCraft Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave)** (and **[ArcWeave Exporter](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export)**) and click **Open in SolidCraft**.
@@ -58,4 +60,4 @@ Full quick start: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/Arc
 
 ## Feedback & Questions
 
-Have you tried ArcWeave on a part or slicer? Leave a comment on the [Workshop page](https://workshop.solidcraft.io/plugin/hainlein/arcweave) or open an issue on [Hainlein4711/ArcWeave](https://github.com/Hainlein4711/ArcWeave/issues).
+Have you tried ArcWeave on a part or slicer? Leave a comment on the [Workshop page](https://workshop.solidcraft.io/plugin/hainlein/arcweave) or open an issue on [Hainlein4711/ArcWeave](https://github.com/Hainlein4711/ArcWeave/issues). Every comment is read and answered.

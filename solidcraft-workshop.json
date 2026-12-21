@@ -3,10 +3,10 @@
   "id": "arcweave",
   "name": "ArcWeave",
   "kind": "plugin",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "licence": "Apache-2.0",
   "min_app_version": "0.50.0",
-  "summary": "Part 1/2: Non-planar 3D printing toolpath generator, preflight diagnostics & 3D preview. Pair with ArcWeave Exporter for G-code/3MF.",
+  "summary": "Non-planar 3D printing in SolidCraft: curved toolpaths for smooth tops and strong walls, preflight checks and 3D preview. Add ArcWeave Exporter for G-code.",
   "description": "README.md",
   "category": "generators",
   "tags": [
@@ -22,8 +22,12 @@
   "permissions": [],
   "files": [
     {
-      "asset": "arcweave-0.4.2.zip",
+      "asset": "arcweave-0.4.3.zip",
       "role": "package"
+    },
+    {
+      "path": "images/workshop-card.png",
+      "role": "image"
     },
     {
       "path": "images/demo-wave-vase.png",
