@@ -58,6 +58,10 @@ Full quick start: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/Arc
 > [!WARNING]
 > Non-planar and free-strand toolpaths move X, Y, and Z simultaneously. Always verify generated G-code in a previewer, adapt your `MachineProfile` / print-head collision envelope, and supervise initial runs. Provided **"AS IS"** without warranty (`MIT OR Apache-2.0`).
 
+## In SolidCraft
+
+![ArcWeave in SolidCraft](images/in-app.png)
+
 ## Works well with
 
 - **[ArcWeave Exporter](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export)** — Export configured non-planar toolpaths as G-code, `.gcode.3mf`, strand STL, or flow-heatmap GLB.
