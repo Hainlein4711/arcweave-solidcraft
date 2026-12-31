@@ -3,7 +3,7 @@
   "id": "arcweave",
   "name": "ArcWeave",
   "kind": "plugin",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "licence": "Apache-2.0",
   "min_app_version": "0.50.0",
   "summary": "Non-planar 3D printing in SolidCraft: curved toolpaths for smooth tops and strong walls, preflight checks and 3D preview. Add ArcWeave Exporter for G-code.",
@@ -22,7 +22,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "arcweave-0.4.4.zip",
+      "asset": "arcweave-0.4.5.zip",
       "role": "package"
     },
     {
