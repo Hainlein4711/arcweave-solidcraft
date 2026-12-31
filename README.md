@@ -62,6 +62,10 @@ Full quick start: [SOLIDCRAFT-QUICKSTART.md](https://github.com/Hainlein4711/Arc
 
 ![ArcWeave in SolidCraft](images/in-app.png)
 
+### Live Diagnostics Panel
+
+![ArcWeave Live Diagnostics Panel in SolidCraft](images/live-panel.png)
+
 ## Works well with
 
 - **[ArcWeave Exporter](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export)** — Export configured non-planar toolpaths as G-code, `.gcode.3mf`, strand STL, or flow-heatmap GLB.

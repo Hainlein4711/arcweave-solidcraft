@@ -48,6 +48,10 @@
     {
       "path": "images/demo-nonplanar-dome.png",
       "role": "image"
+    },
+    {
+      "path": "images/live-panel.png",
+      "role": "image"
     }
   ]
 }
